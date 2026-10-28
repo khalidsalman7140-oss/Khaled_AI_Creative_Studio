@@ -1,0 +1,5 @@
+{
+  "note": "Example only. Do not store real API keys in a distributable ZIP.",
+  "provider": "",
+  "api_key_env_var": "AI_API_KEY"
+}
